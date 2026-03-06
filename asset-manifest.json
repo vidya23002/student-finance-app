@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/student-finance-app/static/js/main.624f510d.js",
+    "index.html": "/student-finance-app/index.html",
+    "main.624f510d.js.map": "/student-finance-app/static/js/main.624f510d.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.624f510d.js"
+  ]
+}
