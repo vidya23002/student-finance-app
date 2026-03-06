@@ -1,10 +1,13 @@
 {
   "files": {
-    "main.js": "/student-finance-app/static/js/main.624f510d.js",
+    "main.css": "/student-finance-app/static/css/main.0734bbde.css",
+    "main.js": "/student-finance-app/static/js/main.d9899d65.js",
     "index.html": "/student-finance-app/index.html",
-    "main.624f510d.js.map": "/student-finance-app/static/js/main.624f510d.js.map"
+    "main.0734bbde.css.map": "/student-finance-app/static/css/main.0734bbde.css.map",
+    "main.d9899d65.js.map": "/student-finance-app/static/js/main.d9899d65.js.map"
   },
   "entrypoints": [
-    "static/js/main.624f510d.js"
+    "static/css/main.0734bbde.css",
+    "static/js/main.d9899d65.js"
   ]
 }
